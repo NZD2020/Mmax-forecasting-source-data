@@ -1,0 +1,645 @@
+file,column,units,definition
+processed/FORGE2022_Model1_subset_events.csv,well,identifier,Source well identifier.
+processed/FORGE2022_Model1_subset_events.csv,Stage,identifier,Original source stage label.
+processed/FORGE2022_Model1_subset_events.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2022_Model1_subset_events.csv,X (m),m,Source X coordinate; source CRS retained.
+processed/FORGE2022_Model1_subset_events.csv,Y (m),m,Source Y coordinate; source CRS retained.
+processed/FORGE2022_Model1_subset_events.csv,depth (m),m,Source event depth.
+processed/FORGE2022_Model1_subset_events.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+processed/FORGE2022_Model1_subset_events.csv,source_file,filename,Original input catalogue.
+processed/FORGE2022_Model1_subset_events.csv,source_excel_row,row,"One-based Excel row, including header."
+processed/FORGE2022_Model1_subset_events.csv,event_id,identifier,Source event identifier; retain with original source file and row.
+processed/FORGE2022_Model1_subset_events.csv,stage,code,Source stage code; PNR uses 1=early calibration and 2=later.
+processed/FORGE2022_Model1_subset_events.csv,catalogue_time_original,source catalogue clock,Unshifted source catalogue timestamp.
+processed/FORGE2022_Model1_subset_events.csv,possible_duplicate,boolean,Source possible-duplicate flag; no rows silently removed.
+processed/FORGE2022_Model1_subset_events.csv,M0,N m,"Scalar seismic moment, 10**(1.5*Mw+9.05)."
+processed/FORGE2022_Model1_subset_events.csv,volume,m3,Gross cumulative injection assigned at this time.
+processed/FORGE2022_Model1_subset_events.csv,volume_alignment,category,"Source volume assignment: sample, interpolation or held endpoint."
+processed/FORGE2022_Model1_subset_events.csv,interpolation_gap_seconds,s,Gap between bracketing injection samples.
+processed/FORGE2022_Model1_subset_events.csv,eligible,boolean,Positive-volume event eligible in the source model.
+processed/FORGE2022_Model1_subset_events.csv,exclusion_reason,text,"Source event-exclusion reason, empty if not excluded."
+processed/FORGE2022_Model1_subset_events.csv,role,category,Calibration/validation role from source run.
+processed/FORGE2022_Model1_subset_events.csv,log10_eta_required,dimensionless log,Base-10 logarithm of required reference coefficient.
+processed/FORGE2022_Model1_subset_events.csv,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+processed/FORGE2022_Model1_subset_events.csv,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+processed/FORGE2022_Model1_subset_events.csv,ordered_envelope,boolean,True where lower reference curve is at most upper reference curve.
+processed/FORGE2022_Model1_subset_events.csv,running_max,magnitude,Running maximum earthquake magnitude.
+processed/FORGE2022_Model1_subset_events.csv,display_time,figure display clock,Timestamp displayed on figure x-axis.
+processed/FORGE2022_Model1_subset_events.csv,eta_required,dimensionless,Earthquake-specific required reference coefficient.
+processed/FORGE2022_Model1_subset_events.csv,ln_eta_required,dimensionless log,Natural logarithm of required reference coefficient.
+processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,volume,m3,Gross cumulative injection assigned at this time.
+processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,volume_alignment,category,"Source volume assignment: sample, interpolation or held endpoint."
+processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,interpolation_gap_seconds,s,Gap between bracketing injection samples.
+processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,ordered_envelope,boolean,True where lower reference curve is at most upper reference curve.
+processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,role,category,Calibration/validation role from source run.
+processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,display_time,figure display clock,Timestamp displayed on figure x-axis.
+figures/Figure_02/FORGE2022_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_02/FORGE2022_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_02/FORGE2022_histogram.csv,count,events,Histogram bin count.
+figures/Figure_02/FORGE2022_histogram.csv,density,inverse x units,Count divided by sample size and bin width.
+figures/Figure_02/FORGE2022_normal_density.csv,x,ln coefficient,Coordinate on natural-log required-coefficient axis.
+figures/Figure_02/FORGE2022_normal_density.csv,pdf,inverse ln coefficient,Descriptive normal probability density.
+figures/Figure_02/FORGE2022_reference_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+figures/Figure_02/FORGE2022_reference_parameters.csv,value,parameter units,Numerical value of named parameter.
+figures/Figure_07/FORGE2022_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_07/FORGE2022_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_07/FORGE2022_histogram.csv,count,events,Histogram bin count.
+figures/Figure_07/FORGE2022_histogram.csv,density,inverse x units,Count divided by sample size and bin width.
+figures/Figure_07/FORGE2022_normal_density.csv,x,ln coefficient,Coordinate on natural-log required-coefficient axis.
+figures/Figure_07/FORGE2022_normal_density.csv,pdf,inverse ln coefficient,Descriptive normal probability density.
+figures/Figure_07/FORGE2022_reference_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+figures/Figure_07/FORGE2022_reference_parameters.csv,value,parameter units,Numerical value of named parameter.
+figures/Figure_06/FORGE2022_event_coefficients.csv,event_id,identifier,Source event identifier; retain with original source file and row.
+figures/Figure_06/FORGE2022_event_coefficients.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+figures/Figure_06/FORGE2022_event_coefficients.csv,display_time,figure display clock,Timestamp displayed on figure x-axis.
+figures/Figure_06/FORGE2022_event_coefficients.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+figures/Figure_06/FORGE2022_event_coefficients.csv,volume,m3,Gross cumulative injection assigned at this time.
+figures/Figure_06/FORGE2022_event_coefficients.csv,eta_required,dimensionless,Earthquake-specific required reference coefficient.
+figures/Figure_06/FORGE2022_event_coefficients.csv,ln_eta_required,dimensionless log,Natural logarithm of required reference coefficient.
+processed/FORGE2022_Model1_full_events.csv,well,identifier,Source well identifier.
+processed/FORGE2022_Model1_full_events.csv,Stage,identifier,Original source stage label.
+processed/FORGE2022_Model1_full_events.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2022_Model1_full_events.csv,X (m),m,Source X coordinate; source CRS retained.
+processed/FORGE2022_Model1_full_events.csv,Y (m),m,Source Y coordinate; source CRS retained.
+processed/FORGE2022_Model1_full_events.csv,depth (m),m,Source event depth.
+processed/FORGE2022_Model1_full_events.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+processed/FORGE2022_Model1_full_events.csv,source_file,filename,Original input catalogue.
+processed/FORGE2022_Model1_full_events.csv,source_excel_row,row,"One-based Excel row, including header."
+processed/FORGE2022_Model1_full_events.csv,event_id,identifier,Source event identifier; retain with original source file and row.
+processed/FORGE2022_Model1_full_events.csv,stage,code,Source stage code; PNR uses 1=early calibration and 2=later.
+processed/FORGE2022_Model1_full_events.csv,catalogue_time_original,source catalogue clock,Unshifted source catalogue timestamp.
+processed/FORGE2022_Model1_full_events.csv,possible_duplicate,boolean,Source possible-duplicate flag; no rows silently removed.
+processed/FORGE2022_Model1_full_events.csv,M0,N m,"Scalar seismic moment, 10**(1.5*Mw+9.05)."
+processed/FORGE2022_Model1_full_events.csv,volume,m3,Gross cumulative injection assigned at this time.
+processed/FORGE2022_Model1_full_events.csv,volume_alignment,category,"Source volume assignment: sample, interpolation or held endpoint."
+processed/FORGE2022_Model1_full_events.csv,interpolation_gap_seconds,s,Gap between bracketing injection samples.
+processed/FORGE2022_Model1_full_events.csv,eligible,boolean,Positive-volume event eligible in the source model.
+processed/FORGE2022_Model1_full_events.csv,role,category,Calibration/validation role from source run.
+processed/FORGE2022_Model1_full_events.csv,log10_eta_required,dimensionless log,Base-10 logarithm of required reference coefficient.
+processed/FORGE2022_Model1_full_events.csv,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+processed/FORGE2022_Model1_full_events.csv,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+processed/FORGE2022_Model1_full_events.csv,ordered_envelope,boolean,True where lower reference curve is at most upper reference curve.
+processed/FORGE2022_Model1_full_events.csv,running_max,magnitude,Running maximum earthquake magnitude.
+processed/FORGE2022_Model1_full_events.csv,display_time,figure display clock,Timestamp displayed on figure x-axis.
+processed/FORGE2022_Model1_full_events.csv,eta_required,dimensionless,Earthquake-specific required reference coefficient.
+processed/FORGE2022_Model1_full_events.csv,ln_eta_required,dimensionless log,Natural logarithm of required reference coefficient.
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,volume,m3,Gross cumulative injection assigned at this time.
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,volume_alignment,category,"Source volume assignment: sample, interpolation or held endpoint."
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,interpolation_gap_seconds,s,Gap between bracketing injection samples.
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,ordered_envelope,boolean,True where lower reference curve is at most upper reference curve.
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,subset_lower,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,subset_upper,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,display_time,figure display clock,Timestamp displayed on figure x-axis.
+figures/Figure_02/FORGE2022_full_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_02/FORGE2022_full_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_02/FORGE2022_full_histogram.csv,count,events,Histogram bin count.
+figures/Figure_02/FORGE2022_full_histogram.csv,density,inverse x units,Count divided by sample size and bin width.
+figures/Figure_02/FORGE2022_full_normal_density.csv,x,ln coefficient,Coordinate on natural-log required-coefficient axis.
+figures/Figure_02/FORGE2022_full_normal_density.csv,pdf,inverse ln coefficient,Descriptive normal probability density.
+figures/Figure_02/FORGE2022_full_reference_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+figures/Figure_02/FORGE2022_full_reference_parameters.csv,value,parameter units,Numerical value of named parameter.
+figures/Figure_07/FORGE2022_full_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_07/FORGE2022_full_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_07/FORGE2022_full_histogram.csv,count,events,Histogram bin count.
+figures/Figure_07/FORGE2022_full_histogram.csv,density,inverse x units,Count divided by sample size and bin width.
+figures/Figure_07/FORGE2022_full_normal_density.csv,x,ln coefficient,Coordinate on natural-log required-coefficient axis.
+figures/Figure_07/FORGE2022_full_normal_density.csv,pdf,inverse ln coefficient,Descriptive normal probability density.
+figures/Figure_07/FORGE2022_full_reference_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+figures/Figure_07/FORGE2022_full_reference_parameters.csv,value,parameter units,Numerical value of named parameter.
+figures/Figure_06/FORGE2022_full_event_coefficients.csv,event_id,identifier,Source event identifier; retain with original source file and row.
+figures/Figure_06/FORGE2022_full_event_coefficients.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+figures/Figure_06/FORGE2022_full_event_coefficients.csv,display_time,figure display clock,Timestamp displayed on figure x-axis.
+figures/Figure_06/FORGE2022_full_event_coefficients.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+figures/Figure_06/FORGE2022_full_event_coefficients.csv,volume,m3,Gross cumulative injection assigned at this time.
+figures/Figure_06/FORGE2022_full_event_coefficients.csv,eta_required,dimensionless,Earthquake-specific required reference coefficient.
+figures/Figure_06/FORGE2022_full_event_coefficients.csv,ln_eta_required,dimensionless log,Natural logarithm of required reference coefficient.
+processed/FORGE2024_Model1_subset_events.csv,well,identifier,Source well identifier.
+processed/FORGE2024_Model1_subset_events.csv,Stage,identifier,Original source stage label.
+processed/FORGE2024_Model1_subset_events.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2024_Model1_subset_events.csv,X (m),m,Source X coordinate; source CRS retained.
+processed/FORGE2024_Model1_subset_events.csv,Y (m),m,Source Y coordinate; source CRS retained.
+processed/FORGE2024_Model1_subset_events.csv,depth (m),m,Source event depth.
+processed/FORGE2024_Model1_subset_events.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+processed/FORGE2024_Model1_subset_events.csv,source_stage,identifier,Original source stage label.
+processed/FORGE2024_Model1_subset_events.csv,event_id,identifier,Source event identifier; retain with original source file and row.
+processed/FORGE2024_Model1_subset_events.csv,M0,N m,"Scalar seismic moment, 10**(1.5*Mw+9.05)."
+processed/FORGE2024_Model1_subset_events.csv,stage,code,Source stage code; PNR uses 1=early calibration and 2=later.
+processed/FORGE2024_Model1_subset_events.csv,volume,m3,Gross cumulative injection assigned at this time.
+processed/FORGE2024_Model1_subset_events.csv,volume_alignment,category,"Source volume assignment: sample, interpolation or held endpoint."
+processed/FORGE2024_Model1_subset_events.csv,interpolation_gap_seconds,s,Gap between bracketing injection samples.
+processed/FORGE2024_Model1_subset_events.csv,eligible,boolean,Positive-volume event eligible in the source model.
+processed/FORGE2024_Model1_subset_events.csv,exclusion_reason,text,"Source event-exclusion reason, empty if not excluded."
+processed/FORGE2024_Model1_subset_events.csv,role,category,Calibration/validation role from source run.
+processed/FORGE2024_Model1_subset_events.csv,log10_eta_required,dimensionless log,Base-10 logarithm of required reference coefficient.
+processed/FORGE2024_Model1_subset_events.csv,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+processed/FORGE2024_Model1_subset_events.csv,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+processed/FORGE2024_Model1_subset_events.csv,ordered_envelope,boolean,True where lower reference curve is at most upper reference curve.
+processed/FORGE2024_Model1_subset_events.csv,display_time,figure display clock,Timestamp displayed on figure x-axis.
+processed/FORGE2024_Model1_subset_events.csv,eta_required,dimensionless,Earthquake-specific required reference coefficient.
+processed/FORGE2024_Model1_subset_events.csv,ln_eta_required,dimensionless log,Natural logarithm of required reference coefficient.
+processed/FORGE2024_Model1_subset_forecast_grid.csv.gz,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2024_Model1_subset_forecast_grid.csv.gz,volume,m3,Gross cumulative injection assigned at this time.
+processed/FORGE2024_Model1_subset_forecast_grid.csv.gz,volume_alignment,category,"Source volume assignment: sample, interpolation or held endpoint."
+processed/FORGE2024_Model1_subset_forecast_grid.csv.gz,interpolation_gap_seconds,s,Gap between bracketing injection samples.
+processed/FORGE2024_Model1_subset_forecast_grid.csv.gz,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+processed/FORGE2024_Model1_subset_forecast_grid.csv.gz,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+processed/FORGE2024_Model1_subset_forecast_grid.csv.gz,ordered_envelope,boolean,True where lower reference curve is at most upper reference curve.
+processed/FORGE2024_Model1_subset_forecast_grid.csv.gz,display_time,figure display clock,Timestamp displayed on figure x-axis.
+figures/Figure_02/FORGE2024_subset_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_02/FORGE2024_subset_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_02/FORGE2024_subset_histogram.csv,count,events,Histogram bin count.
+figures/Figure_02/FORGE2024_subset_histogram.csv,density,inverse x units,Count divided by sample size and bin width.
+figures/Figure_02/FORGE2024_subset_normal_density.csv,x,ln coefficient,Coordinate on natural-log required-coefficient axis.
+figures/Figure_02/FORGE2024_subset_normal_density.csv,pdf,inverse ln coefficient,Descriptive normal probability density.
+figures/Figure_02/FORGE2024_subset_reference_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+figures/Figure_02/FORGE2024_subset_reference_parameters.csv,value,parameter units,Numerical value of named parameter.
+figures/Figure_07/FORGE2024_subset_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_07/FORGE2024_subset_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_07/FORGE2024_subset_histogram.csv,count,events,Histogram bin count.
+figures/Figure_07/FORGE2024_subset_histogram.csv,density,inverse x units,Count divided by sample size and bin width.
+figures/Figure_07/FORGE2024_subset_normal_density.csv,x,ln coefficient,Coordinate on natural-log required-coefficient axis.
+figures/Figure_07/FORGE2024_subset_normal_density.csv,pdf,inverse ln coefficient,Descriptive normal probability density.
+figures/Figure_07/FORGE2024_subset_reference_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+figures/Figure_07/FORGE2024_subset_reference_parameters.csv,value,parameter units,Numerical value of named parameter.
+figures/Figure_06/FORGE2024_subset_event_coefficients.csv,event_id,identifier,Source event identifier; retain with original source file and row.
+figures/Figure_06/FORGE2024_subset_event_coefficients.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+figures/Figure_06/FORGE2024_subset_event_coefficients.csv,display_time,figure display clock,Timestamp displayed on figure x-axis.
+figures/Figure_06/FORGE2024_subset_event_coefficients.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+figures/Figure_06/FORGE2024_subset_event_coefficients.csv,volume,m3,Gross cumulative injection assigned at this time.
+figures/Figure_06/FORGE2024_subset_event_coefficients.csv,eta_required,dimensionless,Earthquake-specific required reference coefficient.
+figures/Figure_06/FORGE2024_subset_event_coefficients.csv,ln_eta_required,dimensionless log,Natural logarithm of required reference coefficient.
+processed/FORGE2024_Model1_full_events.csv,well,identifier,Source well identifier.
+processed/FORGE2024_Model1_full_events.csv,Stage,identifier,Original source stage label.
+processed/FORGE2024_Model1_full_events.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2024_Model1_full_events.csv,X (m),m,Source X coordinate; source CRS retained.
+processed/FORGE2024_Model1_full_events.csv,Y (m),m,Source Y coordinate; source CRS retained.
+processed/FORGE2024_Model1_full_events.csv,depth (m),m,Source event depth.
+processed/FORGE2024_Model1_full_events.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+processed/FORGE2024_Model1_full_events.csv,source_stage,identifier,Original source stage label.
+processed/FORGE2024_Model1_full_events.csv,event_id,identifier,Source event identifier; retain with original source file and row.
+processed/FORGE2024_Model1_full_events.csv,M0,N m,"Scalar seismic moment, 10**(1.5*Mw+9.05)."
+processed/FORGE2024_Model1_full_events.csv,stage,code,Source stage code; PNR uses 1=early calibration and 2=later.
+processed/FORGE2024_Model1_full_events.csv,volume,m3,Gross cumulative injection assigned at this time.
+processed/FORGE2024_Model1_full_events.csv,volume_alignment,category,"Source volume assignment: sample, interpolation or held endpoint."
+processed/FORGE2024_Model1_full_events.csv,interpolation_gap_seconds,s,Gap between bracketing injection samples.
+processed/FORGE2024_Model1_full_events.csv,eligible,boolean,Positive-volume event eligible in the source model.
+processed/FORGE2024_Model1_full_events.csv,log10_eta_required,dimensionless log,Base-10 logarithm of required reference coefficient.
+processed/FORGE2024_Model1_full_events.csv,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+processed/FORGE2024_Model1_full_events.csv,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+processed/FORGE2024_Model1_full_events.csv,ordered_envelope,boolean,True where lower reference curve is at most upper reference curve.
+processed/FORGE2024_Model1_full_events.csv,display_time,figure display clock,Timestamp displayed on figure x-axis.
+processed/FORGE2024_Model1_full_events.csv,eta_required,dimensionless,Earthquake-specific required reference coefficient.
+processed/FORGE2024_Model1_full_events.csv,ln_eta_required,dimensionless log,Natural logarithm of required reference coefficient.
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,volume,m3,Gross cumulative injection assigned at this time.
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,volume_alignment,category,"Source volume assignment: sample, interpolation or held endpoint."
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,interpolation_gap_seconds,s,Gap between bracketing injection samples.
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,ordered_envelope,boolean,True where lower reference curve is at most upper reference curve.
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,subset_lower,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,subset_upper,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,display_time,figure display clock,Timestamp displayed on figure x-axis.
+figures/Figure_02/FORGE2024_full_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_02/FORGE2024_full_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_02/FORGE2024_full_histogram.csv,count,events,Histogram bin count.
+figures/Figure_02/FORGE2024_full_histogram.csv,density,inverse x units,Count divided by sample size and bin width.
+figures/Figure_02/FORGE2024_full_normal_density.csv,x,ln coefficient,Coordinate on natural-log required-coefficient axis.
+figures/Figure_02/FORGE2024_full_normal_density.csv,pdf,inverse ln coefficient,Descriptive normal probability density.
+figures/Figure_02/FORGE2024_full_reference_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+figures/Figure_02/FORGE2024_full_reference_parameters.csv,value,parameter units,Numerical value of named parameter.
+figures/Figure_07/FORGE2024_full_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_07/FORGE2024_full_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_07/FORGE2024_full_histogram.csv,count,events,Histogram bin count.
+figures/Figure_07/FORGE2024_full_histogram.csv,density,inverse x units,Count divided by sample size and bin width.
+figures/Figure_07/FORGE2024_full_normal_density.csv,x,ln coefficient,Coordinate on natural-log required-coefficient axis.
+figures/Figure_07/FORGE2024_full_normal_density.csv,pdf,inverse ln coefficient,Descriptive normal probability density.
+figures/Figure_07/FORGE2024_full_reference_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+figures/Figure_07/FORGE2024_full_reference_parameters.csv,value,parameter units,Numerical value of named parameter.
+figures/Figure_06/FORGE2024_full_event_coefficients.csv,event_id,identifier,Source event identifier; retain with original source file and row.
+figures/Figure_06/FORGE2024_full_event_coefficients.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+figures/Figure_06/FORGE2024_full_event_coefficients.csv,display_time,figure display clock,Timestamp displayed on figure x-axis.
+figures/Figure_06/FORGE2024_full_event_coefficients.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+figures/Figure_06/FORGE2024_full_event_coefficients.csv,volume,m3,Gross cumulative injection assigned at this time.
+figures/Figure_06/FORGE2024_full_event_coefficients.csv,eta_required,dimensionless,Earthquake-specific required reference coefficient.
+figures/Figure_06/FORGE2024_full_event_coefficients.csv,ln_eta_required,dimensionless log,Natural logarithm of required reference coefficient.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,year,calendar year,Campaign year.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,scope,category,Subset=early calibration; full=retrospective calibration.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,observed,magnitude,Largest observed event magnitude.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+metadata/FORGE_Model2_calibration_and_peak_results.csv,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+metadata/FORGE_Model2_calibration_and_peak_results.csv,peak_time,source model clock,Largest-event timestamp.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,peak_volume_m3,m3,Injected/reference volume as identified by column name.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,calibration_volume_m3,m3,Injected/reference volume as identified by column name.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,catalogue_events,events,Count used in stated catalogue/criterion.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,cutoff,source model clock,Calibration boundary.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,catalogue_clock_offset_hours,h,Source clock offset.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,catalogue_clock_offset_minutes,min,Source clock offset.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,LS_Mc,magnitude,Fitted completeness threshold for stated criterion.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,LS_b,inverse magnitude,Fitted b-value for stated criterion.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,LS_events,events,Count used in stated catalogue/criterion.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,LS_seismogenic_index,source convention,"log10(N/Vref)+b*Mc, using volume in m3."
+metadata/FORGE_Model2_calibration_and_peak_results.csv,LS_prediction,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,NLL_Mc,magnitude,Fitted completeness threshold for stated criterion.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,NLL_b,inverse magnitude,Fitted b-value for stated criterion.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,NLL_events,events,Count used in stated catalogue/criterion.
+metadata/FORGE_Model2_calibration_and_peak_results.csv,NLL_seismogenic_index,source convention,"log10(N/Vref)+b*Mc, using volume in m3."
+metadata/FORGE_Model2_calibration_and_peak_results.csv,NLL_prediction,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2022_Model2_events.csv,well,identifier,Source well identifier.
+processed/FORGE2022_Model2_events.csv,Stage,identifier,Original source stage label.
+processed/FORGE2022_Model2_events.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2022_Model2_events.csv,X (m),m,Source X coordinate; source CRS retained.
+processed/FORGE2022_Model2_events.csv,Y (m),m,Source Y coordinate; source CRS retained.
+processed/FORGE2022_Model2_events.csv,depth (m),m,Source event depth.
+processed/FORGE2022_Model2_events.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+processed/FORGE2022_Model2_events.csv,dateTime_orig,source model clock,Adjusted timestamp before nearest-second rounding.
+processed/FORGE2022_Model2_events.csv,Scalar_Seismic_Moment,N m,Individual earthquake scalar seismic moment.
+processed/FORGE2022_Model2_events.csv,calibration_member,boolean,Member of early-stage calibration subset.
+processed/FORGE2022_Model2_forecast_grid.csv.gz,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2022_Model2_forecast_grid.csv.gz,volume_m3,m3,Gross cumulative injection assigned at this time.
+processed/FORGE2022_Model2_forecast_grid.csv.gz,Subset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2022_Model2_forecast_grid.csv.gz,Subset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2022_Model2_forecast_grid.csv.gz,Full Dataset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2022_Model2_forecast_grid.csv.gz,Full Dataset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_02/FORGE2022_subset_magnitude_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_02/FORGE2022_subset_magnitude_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_02/FORGE2022_subset_magnitude_histogram.csv,count,events,Histogram bin count.
+figures/Figure_02/FORGE2022_subset_cumulative_counts.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_02/FORGE2022_subset_cumulative_counts.csv,cumulative_count,events,Observed events at least as large as coordinate.
+figures/Figure_02/FORGE2022_subset_GR_lines.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_02/FORGE2022_subset_GR_lines.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_02/FORGE2022_subset_GR_lines.csv,expected_count,events,Fitted Gutenberg-Richter cumulative count.
+figures/Figure_02/FORGE2022_subset_GR_parameters.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_02/FORGE2022_subset_GR_parameters.csv,mc,magnitude,Magnitude of completeness.
+figures/Figure_02/FORGE2022_subset_GR_parameters.csv,b,inverse magnitude,Fitted Gutenberg-Richter b-value.
+figures/Figure_02/FORGE2022_subset_GR_parameters.csv,b_error,inverse magnitude,Standard error of b-value.
+figures/Figure_08/FORGE2022_subset_completeness_scan.csv,mc_candidate,magnitude,Candidate magnitude of completeness.
+figures/Figure_08/FORGE2022_subset_completeness_scan.csv,r_squared,dimensionless,LS goodness of fit at candidate Mc.
+figures/Figure_08/FORGE2022_subset_completeness_scan.csv,b_ls,inverse magnitude,LS b-value at candidate Mc.
+figures/Figure_08/FORGE2022_subset_completeness_scan.csv,nll,dimensionless,Total negative log likelihood at candidate Mc.
+figures/Figure_08/FORGE2022_subset_completeness_scan.csv,b_nll,inverse magnitude,NLL/MLE b-value at candidate Mc.
+figures/Figure_08/FORGE2022_subset_completeness_scan.csv,is_selected_ls,boolean,Selected by LS shoulder rule.
+figures/Figure_08/FORGE2022_subset_completeness_scan.csv,is_selected_nll,boolean,Selected by NLL shoulder rule.
+figures/Figure_03/FORGE2022_Model2_plotted_endpoints.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+figures/Figure_03/FORGE2022_Model2_plotted_endpoints.csv,volume_m3,m3,Gross cumulative injection assigned at this time.
+figures/Figure_03/FORGE2022_Model2_plotted_endpoints.csv,Subset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_03/FORGE2022_Model2_plotted_endpoints.csv,Subset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_02/FORGE2022_full_magnitude_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_02/FORGE2022_full_magnitude_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_02/FORGE2022_full_magnitude_histogram.csv,count,events,Histogram bin count.
+figures/Figure_02/FORGE2022_full_cumulative_counts.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_02/FORGE2022_full_cumulative_counts.csv,cumulative_count,events,Observed events at least as large as coordinate.
+figures/Figure_02/FORGE2022_full_GR_lines.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_02/FORGE2022_full_GR_lines.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_02/FORGE2022_full_GR_lines.csv,expected_count,events,Fitted Gutenberg-Richter cumulative count.
+figures/Figure_02/FORGE2022_full_GR_parameters.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_02/FORGE2022_full_GR_parameters.csv,mc,magnitude,Magnitude of completeness.
+figures/Figure_02/FORGE2022_full_GR_parameters.csv,b,inverse magnitude,Fitted Gutenberg-Richter b-value.
+figures/Figure_02/FORGE2022_full_GR_parameters.csv,b_error,inverse magnitude,Standard error of b-value.
+figures/Figure_08/FORGE2022_full_completeness_scan.csv,mc_candidate,magnitude,Candidate magnitude of completeness.
+figures/Figure_08/FORGE2022_full_completeness_scan.csv,r_squared,dimensionless,LS goodness of fit at candidate Mc.
+figures/Figure_08/FORGE2022_full_completeness_scan.csv,b_ls,inverse magnitude,LS b-value at candidate Mc.
+figures/Figure_08/FORGE2022_full_completeness_scan.csv,nll,dimensionless,Total negative log likelihood at candidate Mc.
+figures/Figure_08/FORGE2022_full_completeness_scan.csv,b_nll,inverse magnitude,NLL/MLE b-value at candidate Mc.
+figures/Figure_08/FORGE2022_full_completeness_scan.csv,is_selected_ls,boolean,Selected by LS shoulder rule.
+figures/Figure_08/FORGE2022_full_completeness_scan.csv,is_selected_nll,boolean,Selected by NLL shoulder rule.
+figures/Figure_04/FORGE2022_Model2_plotted_endpoints.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+figures/Figure_04/FORGE2022_Model2_plotted_endpoints.csv,volume_m3,m3,Gross cumulative injection assigned at this time.
+figures/Figure_04/FORGE2022_Model2_plotted_endpoints.csv,Full Dataset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_04/FORGE2022_Model2_plotted_endpoints.csv,Full Dataset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_04/FORGE2022_Model2_plotted_endpoints.csv,Subset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_04/FORGE2022_Model2_plotted_endpoints.csv,Subset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2024_Model2_events.csv,well,identifier,Source well identifier.
+processed/FORGE2024_Model2_events.csv,Stage,identifier,Original source stage label.
+processed/FORGE2024_Model2_events.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2024_Model2_events.csv,X (m),m,Source X coordinate; source CRS retained.
+processed/FORGE2024_Model2_events.csv,Y (m),m,Source Y coordinate; source CRS retained.
+processed/FORGE2024_Model2_events.csv,depth (m),m,Source event depth.
+processed/FORGE2024_Model2_events.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+processed/FORGE2024_Model2_events.csv,dateTime_orig,source model clock,Adjusted timestamp before nearest-second rounding.
+processed/FORGE2024_Model2_events.csv,Scalar_Seismic_Moment,N m,Individual earthquake scalar seismic moment.
+processed/FORGE2024_Model2_events.csv,calibration_member,boolean,Member of early-stage calibration subset.
+processed/FORGE2024_Model2_forecast_grid.csv.gz,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/FORGE2024_Model2_forecast_grid.csv.gz,volume_m3,m3,Gross cumulative injection assigned at this time.
+processed/FORGE2024_Model2_forecast_grid.csv.gz,Subset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2024_Model2_forecast_grid.csv.gz,Subset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2024_Model2_forecast_grid.csv.gz,Full Dataset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/FORGE2024_Model2_forecast_grid.csv.gz,Full Dataset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_02/FORGE2024_subset_magnitude_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_02/FORGE2024_subset_magnitude_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_02/FORGE2024_subset_magnitude_histogram.csv,count,events,Histogram bin count.
+figures/Figure_02/FORGE2024_subset_cumulative_counts.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_02/FORGE2024_subset_cumulative_counts.csv,cumulative_count,events,Observed events at least as large as coordinate.
+figures/Figure_02/FORGE2024_subset_GR_lines.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_02/FORGE2024_subset_GR_lines.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_02/FORGE2024_subset_GR_lines.csv,expected_count,events,Fitted Gutenberg-Richter cumulative count.
+figures/Figure_02/FORGE2024_subset_GR_parameters.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_02/FORGE2024_subset_GR_parameters.csv,mc,magnitude,Magnitude of completeness.
+figures/Figure_02/FORGE2024_subset_GR_parameters.csv,b,inverse magnitude,Fitted Gutenberg-Richter b-value.
+figures/Figure_02/FORGE2024_subset_GR_parameters.csv,b_error,inverse magnitude,Standard error of b-value.
+figures/Figure_08/FORGE2024_subset_completeness_scan.csv,mc_candidate,magnitude,Candidate magnitude of completeness.
+figures/Figure_08/FORGE2024_subset_completeness_scan.csv,r_squared,dimensionless,LS goodness of fit at candidate Mc.
+figures/Figure_08/FORGE2024_subset_completeness_scan.csv,b_ls,inverse magnitude,LS b-value at candidate Mc.
+figures/Figure_08/FORGE2024_subset_completeness_scan.csv,nll,dimensionless,Total negative log likelihood at candidate Mc.
+figures/Figure_08/FORGE2024_subset_completeness_scan.csv,b_nll,inverse magnitude,NLL/MLE b-value at candidate Mc.
+figures/Figure_08/FORGE2024_subset_completeness_scan.csv,is_selected_ls,boolean,Selected by LS shoulder rule.
+figures/Figure_08/FORGE2024_subset_completeness_scan.csv,is_selected_nll,boolean,Selected by NLL shoulder rule.
+figures/Figure_03/FORGE2024_Model2_plotted_endpoints.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+figures/Figure_03/FORGE2024_Model2_plotted_endpoints.csv,volume_m3,m3,Gross cumulative injection assigned at this time.
+figures/Figure_03/FORGE2024_Model2_plotted_endpoints.csv,Subset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_03/FORGE2024_Model2_plotted_endpoints.csv,Subset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_02/FORGE2024_full_magnitude_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_02/FORGE2024_full_magnitude_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_02/FORGE2024_full_magnitude_histogram.csv,count,events,Histogram bin count.
+figures/Figure_02/FORGE2024_full_cumulative_counts.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_02/FORGE2024_full_cumulative_counts.csv,cumulative_count,events,Observed events at least as large as coordinate.
+figures/Figure_02/FORGE2024_full_GR_lines.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_02/FORGE2024_full_GR_lines.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_02/FORGE2024_full_GR_lines.csv,expected_count,events,Fitted Gutenberg-Richter cumulative count.
+figures/Figure_02/FORGE2024_full_GR_parameters.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_02/FORGE2024_full_GR_parameters.csv,mc,magnitude,Magnitude of completeness.
+figures/Figure_02/FORGE2024_full_GR_parameters.csv,b,inverse magnitude,Fitted Gutenberg-Richter b-value.
+figures/Figure_02/FORGE2024_full_GR_parameters.csv,b_error,inverse magnitude,Standard error of b-value.
+figures/Figure_08/FORGE2024_full_completeness_scan.csv,mc_candidate,magnitude,Candidate magnitude of completeness.
+figures/Figure_08/FORGE2024_full_completeness_scan.csv,r_squared,dimensionless,LS goodness of fit at candidate Mc.
+figures/Figure_08/FORGE2024_full_completeness_scan.csv,b_ls,inverse magnitude,LS b-value at candidate Mc.
+figures/Figure_08/FORGE2024_full_completeness_scan.csv,nll,dimensionless,Total negative log likelihood at candidate Mc.
+figures/Figure_08/FORGE2024_full_completeness_scan.csv,b_nll,inverse magnitude,NLL/MLE b-value at candidate Mc.
+figures/Figure_08/FORGE2024_full_completeness_scan.csv,is_selected_ls,boolean,Selected by LS shoulder rule.
+figures/Figure_08/FORGE2024_full_completeness_scan.csv,is_selected_nll,boolean,Selected by NLL shoulder rule.
+figures/Figure_04/FORGE2024_Model2_plotted_endpoints.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+figures/Figure_04/FORGE2024_Model2_plotted_endpoints.csv,volume_m3,m3,Gross cumulative injection assigned at this time.
+figures/Figure_04/FORGE2024_Model2_plotted_endpoints.csv,Full Dataset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_04/FORGE2024_Model2_plotted_endpoints.csv,Full Dataset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_04/FORGE2024_Model2_plotted_endpoints.csv,Subset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_04/FORGE2024_Model2_plotted_endpoints.csv,Subset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/PNR1z_forecast_grid.csv.gz,volume,m3,Gross cumulative injection assigned at this time.
+processed/PNR1z_forecast_grid.csv.gz,m1_subset_lower,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m1_subset_upper,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m2_subset_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m2_subset_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m2_subset_lower,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m2_subset_upper,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m1_full_lower,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m1_full_upper,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m2_full_LS,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m2_full_NLL,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m2_full_lower,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_forecast_grid.csv.gz,m2_full_upper,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+processed/PNR1z_subset_events.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/PNR1z_subset_events.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+processed/PNR1z_subset_events.csv,latitude,degrees north,Source geographic event latitude.
+processed/PNR1z_subset_events.csv,longitude,degrees east,Source geographic event longitude.
+processed/PNR1z_subset_events.csv,depth_km,km,Source event depth.
+processed/PNR1z_subset_events.csv,event_id,identifier,Source event identifier; retain with original source file and row.
+processed/PNR1z_subset_events.csv,M0,N m,"Scalar seismic moment, 10**(1.5*Mw+9.05)."
+processed/PNR1z_subset_events.csv,plot_selection_stage,code,Historical density-plot marker forced to 1 by the source renderer; not the physical stage.
+processed/PNR1z_subset_events.csv,volume,m3,Gross cumulative injection assigned at this time.
+processed/PNR1z_subset_events.csv,volume_alignment,category,"Source volume assignment: sample, interpolation or held endpoint."
+processed/PNR1z_subset_events.csv,interpolation_gap_seconds,s,Gap between bracketing injection samples.
+processed/PNR1z_subset_events.csv,eligible,boolean,Positive-volume event eligible in the source model.
+processed/PNR1z_subset_events.csv,exclusion_reason,text,"Source event-exclusion reason, empty if not excluded."
+processed/PNR1z_subset_events.csv,role,category,Calibration/validation role from source run.
+processed/PNR1z_subset_events.csv,log10_eta_required,dimensionless log,Base-10 logarithm of required reference coefficient.
+processed/PNR1z_subset_events.csv,calibration_member,boolean,Member of early-stage calibration subset.
+processed/PNR1z_subset_events.csv,eta_required,dimensionless,Earthquake-specific required reference coefficient.
+processed/PNR1z_subset_events.csv,ln_eta_required,dimensionless log,Natural logarithm of required reference coefficient.
+processed/PNR1z_subset_events.csv,stage,code,Source stage code; PNR uses 1=early calibration and 2=later.
+figures/Figure_05/PNR1z_subset_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_05/PNR1z_subset_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_05/PNR1z_subset_histogram.csv,count,events,Histogram bin count.
+figures/Figure_05/PNR1z_subset_histogram.csv,density,inverse x units,Count divided by sample size and bin width.
+figures/Figure_05/PNR1z_subset_normal_density.csv,x,ln coefficient,Coordinate on natural-log required-coefficient axis.
+figures/Figure_05/PNR1z_subset_normal_density.csv,pdf,inverse ln coefficient,Descriptive normal probability density.
+figures/Figure_05/PNR1z_subset_reference_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+figures/Figure_05/PNR1z_subset_reference_parameters.csv,value,parameter units,Numerical value of named parameter.
+figures/Figure_05/PNR1z_subset_magnitude_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_05/PNR1z_subset_magnitude_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_05/PNR1z_subset_magnitude_histogram.csv,count,events,Histogram bin count.
+figures/Figure_05/PNR1z_subset_cumulative_counts.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_05/PNR1z_subset_cumulative_counts.csv,cumulative_count,events,Observed events at least as large as coordinate.
+figures/Figure_05/PNR1z_subset_GR_lines.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_05/PNR1z_subset_GR_lines.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_05/PNR1z_subset_GR_lines.csv,expected_count,events,Fitted Gutenberg-Richter cumulative count.
+figures/Figure_05/PNR1z_subset_GR_parameters.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_05/PNR1z_subset_GR_parameters.csv,mc,magnitude,Magnitude of completeness.
+figures/Figure_05/PNR1z_subset_GR_parameters.csv,b,inverse magnitude,Fitted Gutenberg-Richter b-value.
+figures/Figure_05/PNR1z_subset_GR_parameters.csv,b_error,inverse magnitude,Standard error of b-value.
+figures/Figure_05/PNR1z_subset_GR_parameters.csv,events_above_mc,events,Calibration events above fitted completeness threshold.
+figures/Figure_05/PNR1z_subset_GR_parameters.csv,reference_volume_m3,m3,Injected/reference volume as identified by column name.
+figures/Figure_05/PNR1z_subset_GR_parameters.csv,seismogenic_index,source convention,log10(N/Vref)+b*Mc; Vref measured in m3.
+processed/PNR1z_full_events.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/PNR1z_full_events.csv,moment magnitude,magnitude,Earthquake magnitude supplied to the analysis.
+processed/PNR1z_full_events.csv,latitude,degrees north,Source geographic event latitude.
+processed/PNR1z_full_events.csv,longitude,degrees east,Source geographic event longitude.
+processed/PNR1z_full_events.csv,depth_km,km,Source event depth.
+processed/PNR1z_full_events.csv,event_id,identifier,Source event identifier; retain with original source file and row.
+processed/PNR1z_full_events.csv,M0,N m,"Scalar seismic moment, 10**(1.5*Mw+9.05)."
+processed/PNR1z_full_events.csv,plot_selection_stage,code,Historical density-plot marker forced to 1 by the source renderer; not the physical stage.
+processed/PNR1z_full_events.csv,volume,m3,Gross cumulative injection assigned at this time.
+processed/PNR1z_full_events.csv,volume_alignment,category,"Source volume assignment: sample, interpolation or held endpoint."
+processed/PNR1z_full_events.csv,interpolation_gap_seconds,s,Gap between bracketing injection samples.
+processed/PNR1z_full_events.csv,eligible,boolean,Positive-volume event eligible in the source model.
+processed/PNR1z_full_events.csv,log10_eta_required,dimensionless log,Base-10 logarithm of required reference coefficient.
+processed/PNR1z_full_events.csv,calibration_member,boolean,Member of early-stage calibration subset.
+processed/PNR1z_full_events.csv,eta_required,dimensionless,Earthquake-specific required reference coefficient.
+processed/PNR1z_full_events.csv,ln_eta_required,dimensionless log,Natural logarithm of required reference coefficient.
+processed/PNR1z_full_events.csv,stage,code,Source stage code; PNR uses 1=early calibration and 2=later.
+figures/Figure_05/PNR1z_full_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_05/PNR1z_full_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_05/PNR1z_full_histogram.csv,count,events,Histogram bin count.
+figures/Figure_05/PNR1z_full_histogram.csv,density,inverse x units,Count divided by sample size and bin width.
+figures/Figure_05/PNR1z_full_normal_density.csv,x,ln coefficient,Coordinate on natural-log required-coefficient axis.
+figures/Figure_05/PNR1z_full_normal_density.csv,pdf,inverse ln coefficient,Descriptive normal probability density.
+figures/Figure_05/PNR1z_full_reference_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+figures/Figure_05/PNR1z_full_reference_parameters.csv,value,parameter units,Numerical value of named parameter.
+figures/Figure_05/PNR1z_full_magnitude_histogram.csv,bin_left,x units,Left histogram bin edge.
+figures/Figure_05/PNR1z_full_magnitude_histogram.csv,bin_right,x units,Right histogram bin edge.
+figures/Figure_05/PNR1z_full_magnitude_histogram.csv,count,events,Histogram bin count.
+figures/Figure_05/PNR1z_full_cumulative_counts.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_05/PNR1z_full_cumulative_counts.csv,cumulative_count,events,Observed events at least as large as coordinate.
+figures/Figure_05/PNR1z_full_GR_lines.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_05/PNR1z_full_GR_lines.csv,magnitude,magnitude,Magnitude coordinate.
+figures/Figure_05/PNR1z_full_GR_lines.csv,expected_count,events,Fitted Gutenberg-Richter cumulative count.
+figures/Figure_05/PNR1z_full_GR_parameters.csv,method,criterion,LS or NLL fitting criterion.
+figures/Figure_05/PNR1z_full_GR_parameters.csv,mc,magnitude,Magnitude of completeness.
+figures/Figure_05/PNR1z_full_GR_parameters.csv,b,inverse magnitude,Fitted Gutenberg-Richter b-value.
+figures/Figure_05/PNR1z_full_GR_parameters.csv,b_error,inverse magnitude,Standard error of b-value.
+figures/Figure_05/PNR1z_full_GR_parameters.csv,events_above_mc,events,Calibration events above fitted completeness threshold.
+figures/Figure_05/PNR1z_full_GR_parameters.csv,reference_volume_m3,m3,Injected/reference volume as identified by column name.
+figures/Figure_05/PNR1z_full_GR_parameters.csv,seismogenic_index,source convention,log10(N/Vref)+b*Mc; Vref measured in m3.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,volume,m3,Gross cumulative injection assigned at this time.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,m1_subset_lower,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,m1_subset_upper,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,m1_full_lower,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,m1_full_upper,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_000,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_001,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_002,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_003,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_004,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_005,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_006,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_007,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_008,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_009,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_010,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_011,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_012,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_013,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_014,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_015,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_016,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_017,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_018,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_019,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_020,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_021,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_022,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_023,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_024,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_025,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_026,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_027,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_028,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_029,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_030,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_031,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_032,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_033,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_034,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_035,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_036,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_037,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_038,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_039,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_040,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_041,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_042,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_043,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_044,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_045,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_046,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,interpolated_047,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,volume,m3,Gross cumulative injection assigned at this time.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,m2_subset_lower,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,m2_subset_upper,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,m2_full_lower,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,m2_full_upper,magnitude,Forecast curve or peak prediction for named model/calibration/criterion.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_000,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_001,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_002,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_003,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_004,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_005,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_006,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_007,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_008,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_009,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_010,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_011,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_012,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_013,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_014,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_015,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_016,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_017,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_018,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_019,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_020,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_021,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_022,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_023,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_024,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_025,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_026,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_027,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_028,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_029,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_030,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_031,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_032,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_033,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_034,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_035,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_036,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_037,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_038,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_039,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_040,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_041,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_042,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_043,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_044,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_045,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_046,magnitude,Interior curve interpolated linearly between bounds for display only.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,interpolated_047,magnitude,Interior curve interpolated linearly between bounds for display only.
+processed/PNR1z_injection_input.csv,dateTime,source model clock,Analysis timestamp; see CLOCK_CONVENTIONS.md.
+processed/PNR1z_injection_input.csv,rate_m3_per_min,m3/min,Injection flow rate from extracted PNR input.
+processed/PNR1z_injection_input.csv,slurry cum volume (m3),m3,PNR cumulative injection input.
+processed/PNR1z_injection_input.csv,slurry cum volume (bbl),bbl,Gross cumulative injection in original oilfield barrels.
+figures/Figure_04/FORGE2022_model_comparison.csv,year,calendar year,Campaign year.
+figures/Figure_04/FORGE2022_model_comparison.csv,model,identifier,Model 1 moment-volume; Model 2 GR statistics.
+figures/Figure_04/FORGE2022_model_comparison.csv,scope,category,Subset=early calibration; full=retrospective calibration.
+figures/Figure_04/FORGE2022_model_comparison.csv,observed,magnitude,Largest observed event magnitude.
+figures/Figure_04/FORGE2022_model_comparison.csv,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+figures/Figure_04/FORGE2022_model_comparison.csv,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+figures/Figure_04/FORGE2022_model_comparison.csv,peak_event_id,identifier,Largest-event source identifier.
+figures/Figure_04/FORGE2022_model_comparison.csv,peak_time,source model clock,Largest-event timestamp.
+figures/Figure_04/FORGE2022_model_comparison.csv,volume_m3,m3,Gross cumulative injection assigned at this time.
+figures/Figure_04/FORGE2022_model_comparison.csv,source,text,Provenance of comparison value.
+figures/Figure_04/FORGE2024_model_comparison.csv,year,calendar year,Campaign year.
+figures/Figure_04/FORGE2024_model_comparison.csv,model,identifier,Model 1 moment-volume; Model 2 GR statistics.
+figures/Figure_04/FORGE2024_model_comparison.csv,scope,category,Subset=early calibration; full=retrospective calibration.
+figures/Figure_04/FORGE2024_model_comparison.csv,observed,magnitude,Largest observed event magnitude.
+figures/Figure_04/FORGE2024_model_comparison.csv,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+figures/Figure_04/FORGE2024_model_comparison.csv,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+figures/Figure_04/FORGE2024_model_comparison.csv,peak_event_id,identifier,Largest-event source identifier.
+figures/Figure_04/FORGE2024_model_comparison.csv,peak_time,source model clock,Largest-event timestamp.
+figures/Figure_04/FORGE2024_model_comparison.csv,volume_m3,m3,Gross cumulative injection assigned at this time.
+figures/Figure_04/FORGE2024_model_comparison.csv,source,text,Provenance of comparison value.
+figures/Figure_05/PNR1z_model_comparison.csv,model,identifier,Model 1 moment-volume; Model 2 GR statistics.
+figures/Figure_05/PNR1z_model_comparison.csv,scope,category,Subset=early calibration; full=retrospective calibration.
+figures/Figure_05/PNR1z_model_comparison.csv,observed,magnitude,Largest observed event magnitude.
+figures/Figure_05/PNR1z_model_comparison.csv,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+figures/Figure_05/PNR1z_model_comparison.csv,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+figures/Figure_05/PNR1z_model_comparison.csv,peak_time,source model clock,Largest-event timestamp.
+figures/Figure_05/PNR1z_model_comparison.csv,peak_event_id,identifier,Largest-event source identifier.
+figures/Figure_05/PNR1z_model_comparison.csv,volume_m3,m3,Gross cumulative injection assigned at this time.
+processed/maximum_event_forecast_comparison.csv,year,calendar year,Campaign year.
+processed/maximum_event_forecast_comparison.csv,model,identifier,Model 1 moment-volume; Model 2 GR statistics.
+processed/maximum_event_forecast_comparison.csv,scope,category,Subset=early calibration; full=retrospective calibration.
+processed/maximum_event_forecast_comparison.csv,observed,magnitude,Largest observed event magnitude.
+processed/maximum_event_forecast_comparison.csv,lower,magnitude,"Lower model reference curve, retaining low-volume crossings."
+processed/maximum_event_forecast_comparison.csv,upper,magnitude,"Upper model reference curve, retaining low-volume crossings."
+processed/maximum_event_forecast_comparison.csv,peak_event_id,identifier,Largest-event source identifier.
+processed/maximum_event_forecast_comparison.csv,peak_time,source model clock,Largest-event timestamp.
+processed/maximum_event_forecast_comparison.csv,volume_m3,m3,Gross cumulative injection assigned at this time.
+processed/maximum_event_forecast_comparison.csv,source,text,Provenance of comparison value.
+processed/maximum_event_forecast_comparison.csv,dataset,identifier,Campaign identifier.
+metadata/interpolation_fractions_200.csv,curve_index,integer,Zero-based interpolated display-curve index.
+metadata/interpolation_fractions_200.csv,line_fraction,dimensionless,Fraction between LS and NLL endpoints; visualization only.
+metadata/calibrated_parameters.csv,dataset,identifier,Campaign identifier.
+metadata/calibrated_parameters.csv,scope,category,Subset=early calibration; full=retrospective calibration.
+metadata/calibrated_parameters.csv,model,identifier,Model 1 moment-volume; Model 2 GR statistics.
+metadata/calibrated_parameters.csv,parameter,name,Coefficient or descriptive fit parameter.
+metadata/calibrated_parameters.csv,value,parameter units,Numerical value of named parameter.
+FIGURE_PANEL_INDEX.csv,figure,integer,Manuscript figure number.
+FIGURE_PANEL_INDEX.csv,panel,letter,Panel label in manuscript.
+FIGURE_PANEL_INDEX.csv,dataset,identifier,Campaign identifier.
+FIGURE_PANEL_INDEX.csv,calibration,category,Calibration scope used for this panel.
+FIGURE_PANEL_INDEX.csv,component,text,Numerical plot element represented by the indexed file.
+FIGURE_PANEL_INDEX.csv,file,relative path,Path within this deposit package.
+FIGURE_PANEL_INDEX.csv,note,text,Selection or interpretation note.
+metadata/original_Model2_input_checksums.csv,year,calendar year,Campaign year.
+metadata/original_Model2_input_checksums.csv,filename,filename,Original source workbook or script filename.
+metadata/original_Model2_input_checksums.csv,sha256,hexadecimal,SHA-256 checksum of original file.

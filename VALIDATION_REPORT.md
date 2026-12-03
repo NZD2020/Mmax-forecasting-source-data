@@ -1,0 +1,218 @@
+# Validation report
+
+205 checks passed.
+
+## Checks
+
+- FORGE2022 subset anchor
+- FORGE2022 subset coefficient equation
+- Figure 2a histogram normalization: 210 events
+- Figure 7a histogram normalization: 210 events
+- FORGE2022 full anchor
+- FORGE2022 full coefficient equation
+- Figure 2b histogram normalization: 2588 events
+- Figure 7b histogram normalization: 2588 events
+- FORGE2024 subset anchor
+- FORGE2024 subset coefficient equation
+- Figure 2c histogram normalization: 322 events
+- Figure 7c histogram normalization: 322 events
+- FORGE2024 full anchor
+- FORGE2024 full coefficient equation
+- Figure 2d histogram normalization: 2680 events
+- Figure 7d histogram normalization: 2680 events
+- FORGE2022 Model 2 subset event membership: 210
+- FORGE2022 Model 2 subset LS selected parameters
+- FORGE2022 Model 2 subset NLL selected parameters
+- FORGE2022 Model 2 full event membership: 2588
+- FORGE2022 Model 2 full LS selected parameters
+- FORGE2022 Model 2 full NLL selected parameters
+- FORGE2024 Model 2 subset event membership: 322
+- FORGE2024 Model 2 subset LS selected parameters
+- FORGE2024 Model 2 subset NLL selected parameters
+- FORGE2024 Model 2 full event membership: 2680
+- FORGE2024 Model 2 full LS selected parameters
+- FORGE2024 Model 2 full NLL selected parameters
+- PNR1z subset event count
+- PNR1z subset anchor
+- Figure 5a histogram normalization: 11919 events
+- PNR1z full event count
+- PNR1z full anchor
+- Figure 5b histogram normalization: 38453 events
+- FORGE2022 Model 1C-D subset peak forecast-grid agreement
+- FORGE2022 Model 2 subset peak forecast-grid agreement
+- FORGE2022 Model 1C-D full peak forecast-grid agreement
+- FORGE2022 Model 2 full peak forecast-grid agreement
+- FORGE2024 Model 1C-D subset peak forecast-grid agreement
+- FORGE2024 Model 2 subset peak forecast-grid agreement
+- FORGE2024 Model 1C-D full peak forecast-grid agreement
+- FORGE2024 Model 2 full peak forecast-grid agreement
+- PNR1z Model 1C-D subset peak forecast-grid agreement
+- PNR1z Model 2 subset peak forecast-grid agreement
+- PNR1z Model 1C-D full peak forecast-grid agreement
+- PNR1z Model 2 full peak forecast-grid agreement
+- Input checksum 2022 ourModel_2_Mmax_prediction_2022April_allData_multi_onlyInj_2026.3.17.py
+- Input checksum 2022 FORGECatalog_April22_well16AStage 1.xlsx
+- Input checksum 2022 FORGECatalog_April22_well16AStage 2.xlsx
+- Input checksum 2022 FORGECatalog_April22_well16AStage 3.xlsx
+- Input checksum 2022 extended_cumulative_volumes.xlsx
+- Input checksum 2024 ourModel_2_Mmax_prediction_2024April_allData_multi_2026.3.17.py
+- Input checksum 2024 FORGECatalog_April24_well16APost Stim A.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16APost Stim B.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16APost Stim C.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16APost Stim D.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 10.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 10B.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 10C.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 3R.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 4.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 5.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 6.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 7.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 7C.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 7b.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 8.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 8b.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 9.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 9B.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 9C.xlsx
+- Input checksum 2024 FORGECatalog_April24_well16AStage 9D.xlsx
+- Input checksum 2024 16A_Stage 3R_slurry Data.xlsx
+- Input checksum 2024 16A_Stage 4_slurry Data.xlsx
+- Input checksum 2024 16A_Stage 5_slurry Data.xlsx
+- Input checksum 2024 16A_Stage 6A_slurry Data.xlsx
+- Input checksum 2024 16A_Stage 6B_slurry Data.xlsx
+- Input checksum 2024 16A_Stage 7_slurry Data.xlsx
+- Input checksum 2024 16A_Stage 8_slurry Data.xlsx
+- Input checksum 2024 16A_Stage 9_slurry Data.xlsx
+- Input checksum 2024 16A_Stage 10_slurry Data.xlsx
+- Figure 2 panel coverage: a,b,c,d,e,f,g,h
+- Figure 3 panel coverage: a,b,c,d
+- Figure 4 panel coverage: a,b,c,d,e,f
+- Figure 5 panel coverage: a,b,c,d,e,f,g
+- Figure 6 panel coverage: a,b,c,d
+- Figure 7 panel coverage: a,b,c,d
+- Figure 8 panel coverage: a,b,c,d
+- Panel source exists figures/Figure_02/FORGE2022_histogram.csv
+- Panel source exists figures/Figure_02/FORGE2022_normal_density.csv
+- Panel source exists figures/Figure_02/FORGE2022_reference_parameters.csv
+- Panel source exists figures/Figure_07/FORGE2022_histogram.csv
+- Panel source exists figures/Figure_07/FORGE2022_normal_density.csv
+- Panel source exists figures/Figure_07/FORGE2022_reference_parameters.csv
+- Panel source exists figures/Figure_06/FORGE2022_event_coefficients.csv
+- Panel source exists processed/FORGE2022_Model1_subset_events.csv
+- Panel source exists processed/FORGE2022_Model1_subset_events.csv
+- Panel source exists processed/FORGE2022_Model1_subset_forecast_grid.csv.gz
+- Panel source exists processed/FORGE2022_Model1_subset_events.csv
+- Panel source exists figures/Figure_02/FORGE2022_full_histogram.csv
+- Panel source exists figures/Figure_02/FORGE2022_full_normal_density.csv
+- Panel source exists figures/Figure_02/FORGE2022_full_reference_parameters.csv
+- Panel source exists figures/Figure_07/FORGE2022_full_histogram.csv
+- Panel source exists figures/Figure_07/FORGE2022_full_normal_density.csv
+- Panel source exists figures/Figure_07/FORGE2022_full_reference_parameters.csv
+- Panel source exists figures/Figure_06/FORGE2022_full_event_coefficients.csv
+- Panel source exists processed/FORGE2022_Model1_full_events.csv
+- Panel source exists processed/FORGE2022_Model1_full_events.csv
+- Panel source exists processed/FORGE2022_Model1_full_forecast_grid.csv.gz
+- Panel source exists processed/FORGE2022_Model1_full_events.csv
+- Panel source exists figures/Figure_02/FORGE2024_subset_histogram.csv
+- Panel source exists figures/Figure_02/FORGE2024_subset_normal_density.csv
+- Panel source exists figures/Figure_02/FORGE2024_subset_reference_parameters.csv
+- Panel source exists figures/Figure_07/FORGE2024_subset_histogram.csv
+- Panel source exists figures/Figure_07/FORGE2024_subset_normal_density.csv
+- Panel source exists figures/Figure_07/FORGE2024_subset_reference_parameters.csv
+- Panel source exists figures/Figure_06/FORGE2024_subset_event_coefficients.csv
+- Panel source exists processed/FORGE2024_Model1_subset_events.csv
+- Panel source exists processed/FORGE2024_Model1_subset_events.csv
+- Panel source exists processed/FORGE2024_Model1_subset_forecast_grid.csv.gz
+- Panel source exists processed/FORGE2024_Model1_subset_events.csv
+- Panel source exists figures/Figure_02/FORGE2024_full_histogram.csv
+- Panel source exists figures/Figure_02/FORGE2024_full_normal_density.csv
+- Panel source exists figures/Figure_02/FORGE2024_full_reference_parameters.csv
+- Panel source exists figures/Figure_07/FORGE2024_full_histogram.csv
+- Panel source exists figures/Figure_07/FORGE2024_full_normal_density.csv
+- Panel source exists figures/Figure_07/FORGE2024_full_reference_parameters.csv
+- Panel source exists figures/Figure_06/FORGE2024_full_event_coefficients.csv
+- Panel source exists processed/FORGE2024_Model1_full_events.csv
+- Panel source exists processed/FORGE2024_Model1_full_events.csv
+- Panel source exists processed/FORGE2024_Model1_full_forecast_grid.csv.gz
+- Panel source exists processed/FORGE2024_Model1_full_events.csv
+- Panel source exists figures/Figure_02/FORGE2022_subset_magnitude_histogram.csv
+- Panel source exists figures/Figure_02/FORGE2022_subset_cumulative_counts.csv
+- Panel source exists figures/Figure_02/FORGE2022_subset_GR_lines.csv
+- Panel source exists figures/Figure_02/FORGE2022_subset_GR_parameters.csv
+- Panel source exists processed/FORGE2022_Model2_events.csv
+- Panel source exists figures/Figure_08/FORGE2022_subset_completeness_scan.csv
+- Panel source exists figures/Figure_03/FORGE2022_Model2_plotted_endpoints.csv
+- Panel source exists processed/FORGE2022_Model2_events.csv
+- Panel source exists processed/FORGE2022_Model2_forecast_grid.csv.gz
+- Panel source exists figures/Figure_02/FORGE2022_full_magnitude_histogram.csv
+- Panel source exists figures/Figure_02/FORGE2022_full_cumulative_counts.csv
+- Panel source exists figures/Figure_02/FORGE2022_full_GR_lines.csv
+- Panel source exists figures/Figure_02/FORGE2022_full_GR_parameters.csv
+- Panel source exists processed/FORGE2022_Model2_events.csv
+- Panel source exists figures/Figure_08/FORGE2022_full_completeness_scan.csv
+- Panel source exists figures/Figure_04/FORGE2022_Model2_plotted_endpoints.csv
+- Panel source exists processed/FORGE2022_Model2_events.csv
+- Panel source exists processed/FORGE2022_Model2_forecast_grid.csv.gz
+- Panel source exists figures/Figure_02/FORGE2024_subset_magnitude_histogram.csv
+- Panel source exists figures/Figure_02/FORGE2024_subset_cumulative_counts.csv
+- Panel source exists figures/Figure_02/FORGE2024_subset_GR_lines.csv
+- Panel source exists figures/Figure_02/FORGE2024_subset_GR_parameters.csv
+- Panel source exists processed/FORGE2024_Model2_events.csv
+- Panel source exists figures/Figure_08/FORGE2024_subset_completeness_scan.csv
+- Panel source exists figures/Figure_03/FORGE2024_Model2_plotted_endpoints.csv
+- Panel source exists processed/FORGE2024_Model2_events.csv
+- Panel source exists processed/FORGE2024_Model2_forecast_grid.csv.gz
+- Panel source exists figures/Figure_02/FORGE2024_full_magnitude_histogram.csv
+- Panel source exists figures/Figure_02/FORGE2024_full_cumulative_counts.csv
+- Panel source exists figures/Figure_02/FORGE2024_full_GR_lines.csv
+- Panel source exists figures/Figure_02/FORGE2024_full_GR_parameters.csv
+- Panel source exists processed/FORGE2024_Model2_events.csv
+- Panel source exists figures/Figure_08/FORGE2024_full_completeness_scan.csv
+- Panel source exists figures/Figure_04/FORGE2024_Model2_plotted_endpoints.csv
+- Panel source exists processed/FORGE2024_Model2_events.csv
+- Panel source exists processed/FORGE2024_Model2_forecast_grid.csv.gz
+- Panel source exists figures/Figure_05/PNR1z_subset_histogram.csv
+- Panel source exists figures/Figure_05/PNR1z_subset_normal_density.csv
+- Panel source exists figures/Figure_05/PNR1z_subset_reference_parameters.csv
+- Panel source exists figures/Figure_05/PNR1z_subset_magnitude_histogram.csv
+- Panel source exists figures/Figure_05/PNR1z_subset_cumulative_counts.csv
+- Panel source exists figures/Figure_05/PNR1z_subset_GR_lines.csv
+- Panel source exists figures/Figure_05/PNR1z_subset_GR_parameters.csv
+- Panel source exists processed/PNR1z_subset_events.csv
+- Panel source exists processed/PNR1z_subset_events.csv
+- Panel source exists figures/Figure_05/PNR1z_full_histogram.csv
+- Panel source exists figures/Figure_05/PNR1z_full_normal_density.csv
+- Panel source exists figures/Figure_05/PNR1z_full_reference_parameters.csv
+- Panel source exists figures/Figure_05/PNR1z_full_magnitude_histogram.csv
+- Panel source exists figures/Figure_05/PNR1z_full_cumulative_counts.csv
+- Panel source exists figures/Figure_05/PNR1z_full_GR_lines.csv
+- Panel source exists figures/Figure_05/PNR1z_full_GR_parameters.csv
+- Panel source exists processed/PNR1z_full_events.csv
+- Panel source exists processed/PNR1z_full_events.csv
+- Panel source exists figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz
+- Panel source exists processed/PNR1z_full_events.csv
+- Panel source exists processed/PNR1z_forecast_grid.csv.gz
+- Panel source exists figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz
+- Panel source exists processed/PNR1z_full_events.csv
+- Panel source exists processed/PNR1z_forecast_grid.csv.gz
+- Panel source exists figures/Figure_04/FORGE2022_model_comparison.csv
+- Panel source exists figures/Figure_04/FORGE2024_model_comparison.csv
+- Panel source exists figures/Figure_05/PNR1z_model_comparison.csv
+- Figure 1 excluded
+
+## Interpretation
+
+Checked: Model 1 anchor maxima and event-coefficient equations; Model 2 selected Mc/b fits and catalogue counts; peak comparison values against forecast grids; histogram normalization; source input-workbook checksums; and complete Figure 2-8 panel/file coverage. No numerical values were obtained by digitizing graphics. Full-catalogue calibration remains retrospective. Independent source-clock verification, physical forecast validation and licence confirmation are outside this assembly. PNR uses 48 interior display curves and FORGE Model 2 uses 200, as in the source renderers.
+
+## Additional export checks
+
+- Independent GR-line equation FORGE2022_full
+- Independent GR-line equation FORGE2022_subset
+- Independent GR-line equation FORGE2024_full
+- Independent GR-line equation FORGE2024_subset
+- Independent GR-line equation PNR1z_full
+- Independent GR-line equation PNR1z_subset
+- All 93 CSV tables parse and match manifest dimensions
+- All exported columns have data dictionary definitions
+- PNR early/later stage membership matches recorded cutoff

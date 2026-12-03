@@ -1,0 +1,108 @@
+figure,panel,dataset,calibration,component,file,note
+2,a,FORGE2022,subset,histogram,figures/Figure_02/FORGE2022_histogram.csv,
+2,a,FORGE2022,subset,normal density,figures/Figure_02/FORGE2022_normal_density.csv,
+2,a,FORGE2022,subset,reference lines and fitted density parameters,figures/Figure_02/FORGE2022_reference_parameters.csv,
+7,a,FORGE2022,subset,histogram,figures/Figure_07/FORGE2022_histogram.csv,
+7,a,FORGE2022,subset,normal density,figures/Figure_07/FORGE2022_normal_density.csv,
+7,a,FORGE2022,subset,reference lines and fitted density parameters,figures/Figure_07/FORGE2022_reference_parameters.csv,
+6,a,FORGE2022,subset,event coefficient scatter,figures/Figure_06/FORGE2022_event_coefficients.csv,
+2,a,FORGE2022,subset,individual coefficient inputs,processed/FORGE2022_Model1_subset_events.csv,"Select eligible calibration events for subset, all eligible for full."
+7,a,FORGE2022,subset,individual coefficient inputs,processed/FORGE2022_Model1_subset_events.csv,"Select eligible calibration events for subset, all eligible for full."
+3,a,FORGE2022,subset,Model 1 bounds and injection curve,processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,"Use display_time. Entire support grid supplied, including values outside figure limits."
+3,a,FORGE2022,subset,observed earthquakes,processed/FORGE2022_Model1_subset_events.csv,Subset panels use stage==1; full panels use all events.
+2,b,FORGE2022,full,histogram,figures/Figure_02/FORGE2022_full_histogram.csv,
+2,b,FORGE2022,full,normal density,figures/Figure_02/FORGE2022_full_normal_density.csv,
+2,b,FORGE2022,full,reference lines and fitted density parameters,figures/Figure_02/FORGE2022_full_reference_parameters.csv,
+7,b,FORGE2022,full,histogram,figures/Figure_07/FORGE2022_full_histogram.csv,
+7,b,FORGE2022,full,normal density,figures/Figure_07/FORGE2022_full_normal_density.csv,
+7,b,FORGE2022,full,reference lines and fitted density parameters,figures/Figure_07/FORGE2022_full_reference_parameters.csv,
+6,b,FORGE2022,full,event coefficient scatter,figures/Figure_06/FORGE2022_full_event_coefficients.csv,
+2,b,FORGE2022,full,individual coefficient inputs,processed/FORGE2022_Model1_full_events.csv,"Select eligible calibration events for subset, all eligible for full."
+7,b,FORGE2022,full,individual coefficient inputs,processed/FORGE2022_Model1_full_events.csv,"Select eligible calibration events for subset, all eligible for full."
+4,a,FORGE2022,full,Model 1 bounds and injection curve,processed/FORGE2022_Model1_full_forecast_grid.csv.gz,"Use display_time. Entire support grid supplied, including values outside figure limits."
+4,a,FORGE2022,full,observed earthquakes,processed/FORGE2022_Model1_full_events.csv,Subset panels use stage==1; full panels use all events.
+2,c,FORGE2024,subset,histogram,figures/Figure_02/FORGE2024_subset_histogram.csv,
+2,c,FORGE2024,subset,normal density,figures/Figure_02/FORGE2024_subset_normal_density.csv,
+2,c,FORGE2024,subset,reference lines and fitted density parameters,figures/Figure_02/FORGE2024_subset_reference_parameters.csv,
+7,c,FORGE2024,subset,histogram,figures/Figure_07/FORGE2024_subset_histogram.csv,
+7,c,FORGE2024,subset,normal density,figures/Figure_07/FORGE2024_subset_normal_density.csv,
+7,c,FORGE2024,subset,reference lines and fitted density parameters,figures/Figure_07/FORGE2024_subset_reference_parameters.csv,
+6,c,FORGE2024,subset,event coefficient scatter,figures/Figure_06/FORGE2024_subset_event_coefficients.csv,
+2,c,FORGE2024,subset,individual coefficient inputs,processed/FORGE2024_Model1_subset_events.csv,"Select eligible calibration events for subset, all eligible for full."
+7,c,FORGE2024,subset,individual coefficient inputs,processed/FORGE2024_Model1_subset_events.csv,"Select eligible calibration events for subset, all eligible for full."
+3,b,FORGE2024,subset,Model 1 bounds and injection curve,processed/FORGE2024_Model1_subset_forecast_grid.csv.gz,"Use display_time. Entire support grid supplied, including values outside figure limits."
+3,b,FORGE2024,subset,observed earthquakes,processed/FORGE2024_Model1_subset_events.csv,Subset panels use stage==1; full panels use all events.
+2,d,FORGE2024,full,histogram,figures/Figure_02/FORGE2024_full_histogram.csv,
+2,d,FORGE2024,full,normal density,figures/Figure_02/FORGE2024_full_normal_density.csv,
+2,d,FORGE2024,full,reference lines and fitted density parameters,figures/Figure_02/FORGE2024_full_reference_parameters.csv,
+7,d,FORGE2024,full,histogram,figures/Figure_07/FORGE2024_full_histogram.csv,
+7,d,FORGE2024,full,normal density,figures/Figure_07/FORGE2024_full_normal_density.csv,
+7,d,FORGE2024,full,reference lines and fitted density parameters,figures/Figure_07/FORGE2024_full_reference_parameters.csv,
+6,d,FORGE2024,full,event coefficient scatter,figures/Figure_06/FORGE2024_full_event_coefficients.csv,
+2,d,FORGE2024,full,individual coefficient inputs,processed/FORGE2024_Model1_full_events.csv,"Select eligible calibration events for subset, all eligible for full."
+7,d,FORGE2024,full,individual coefficient inputs,processed/FORGE2024_Model1_full_events.csv,"Select eligible calibration events for subset, all eligible for full."
+4,b,FORGE2024,full,Model 1 bounds and injection curve,processed/FORGE2024_Model1_full_forecast_grid.csv.gz,"Use display_time. Entire support grid supplied, including values outside figure limits."
+4,b,FORGE2024,full,observed earthquakes,processed/FORGE2024_Model1_full_events.csv,Subset panels use stage==1; full panels use all events.
+2,e,FORGE2022,subset,magnitude histogram,figures/Figure_02/FORGE2022_subset_magnitude_histogram.csv,
+2,e,FORGE2022,subset,observed cumulative counts,figures/Figure_02/FORGE2022_subset_cumulative_counts.csv,
+2,e,FORGE2022,subset,fitted GR lines,figures/Figure_02/FORGE2022_subset_GR_lines.csv,
+2,e,FORGE2022,subset,GR parameters and completeness reference lines,figures/Figure_02/FORGE2022_subset_GR_parameters.csv,
+2,e,FORGE2022,subset,observed magnitude inputs,processed/FORGE2022_Model2_events.csv,Select calibration_member for subset.
+8,a,FORGE2022,subset,"R-squared, NLL curves and selected Mc markers",figures/Figure_08/FORGE2022_subset_completeness_scan.csv,
+3,c,FORGE2022,subset,plotted forecast endpoints and injection,figures/Figure_03/FORGE2022_Model2_plotted_endpoints.csv,
+3,c,FORGE2022,subset,observed earthquakes,processed/FORGE2022_Model2_events.csv,Subset uses calibration_member.
+3,c,FORGE2022,subset,full support forecast grid,processed/FORGE2022_Model2_forecast_grid.csv.gz,
+2,f,FORGE2022,full,magnitude histogram,figures/Figure_02/FORGE2022_full_magnitude_histogram.csv,
+2,f,FORGE2022,full,observed cumulative counts,figures/Figure_02/FORGE2022_full_cumulative_counts.csv,
+2,f,FORGE2022,full,fitted GR lines,figures/Figure_02/FORGE2022_full_GR_lines.csv,
+2,f,FORGE2022,full,GR parameters and completeness reference lines,figures/Figure_02/FORGE2022_full_GR_parameters.csv,
+2,f,FORGE2022,full,observed magnitude inputs,processed/FORGE2022_Model2_events.csv,Select calibration_member for subset.
+8,b,FORGE2022,full,"R-squared, NLL curves and selected Mc markers",figures/Figure_08/FORGE2022_full_completeness_scan.csv,
+4,c,FORGE2022,full,plotted forecast endpoints and injection,figures/Figure_04/FORGE2022_Model2_plotted_endpoints.csv,
+4,c,FORGE2022,full,observed earthquakes,processed/FORGE2022_Model2_events.csv,Subset uses calibration_member.
+4,c,FORGE2022,full,full support forecast grid,processed/FORGE2022_Model2_forecast_grid.csv.gz,
+2,g,FORGE2024,subset,magnitude histogram,figures/Figure_02/FORGE2024_subset_magnitude_histogram.csv,
+2,g,FORGE2024,subset,observed cumulative counts,figures/Figure_02/FORGE2024_subset_cumulative_counts.csv,
+2,g,FORGE2024,subset,fitted GR lines,figures/Figure_02/FORGE2024_subset_GR_lines.csv,
+2,g,FORGE2024,subset,GR parameters and completeness reference lines,figures/Figure_02/FORGE2024_subset_GR_parameters.csv,
+2,g,FORGE2024,subset,observed magnitude inputs,processed/FORGE2024_Model2_events.csv,Select calibration_member for subset.
+8,c,FORGE2024,subset,"R-squared, NLL curves and selected Mc markers",figures/Figure_08/FORGE2024_subset_completeness_scan.csv,
+3,d,FORGE2024,subset,plotted forecast endpoints and injection,figures/Figure_03/FORGE2024_Model2_plotted_endpoints.csv,
+3,d,FORGE2024,subset,observed earthquakes,processed/FORGE2024_Model2_events.csv,Subset uses calibration_member.
+3,d,FORGE2024,subset,full support forecast grid,processed/FORGE2024_Model2_forecast_grid.csv.gz,
+2,h,FORGE2024,full,magnitude histogram,figures/Figure_02/FORGE2024_full_magnitude_histogram.csv,
+2,h,FORGE2024,full,observed cumulative counts,figures/Figure_02/FORGE2024_full_cumulative_counts.csv,
+2,h,FORGE2024,full,fitted GR lines,figures/Figure_02/FORGE2024_full_GR_lines.csv,
+2,h,FORGE2024,full,GR parameters and completeness reference lines,figures/Figure_02/FORGE2024_full_GR_parameters.csv,
+2,h,FORGE2024,full,observed magnitude inputs,processed/FORGE2024_Model2_events.csv,Select calibration_member for subset.
+8,d,FORGE2024,full,"R-squared, NLL curves and selected Mc markers",figures/Figure_08/FORGE2024_full_completeness_scan.csv,
+4,d,FORGE2024,full,plotted forecast endpoints and injection,figures/Figure_04/FORGE2024_Model2_plotted_endpoints.csv,
+4,d,FORGE2024,full,observed earthquakes,processed/FORGE2024_Model2_events.csv,Subset uses calibration_member.
+4,d,FORGE2024,full,full support forecast grid,processed/FORGE2024_Model2_forecast_grid.csv.gz,
+5,a,PNR1z,subset,histogram,figures/Figure_05/PNR1z_subset_histogram.csv,
+5,a,PNR1z,subset,normal density,figures/Figure_05/PNR1z_subset_normal_density.csv,
+5,a,PNR1z,subset,reference lines and fitted density parameters,figures/Figure_05/PNR1z_subset_reference_parameters.csv,
+5,c,PNR1z,subset,magnitude histogram,figures/Figure_05/PNR1z_subset_magnitude_histogram.csv,
+5,c,PNR1z,subset,observed cumulative counts,figures/Figure_05/PNR1z_subset_cumulative_counts.csv,
+5,c,PNR1z,subset,fitted GR lines,figures/Figure_05/PNR1z_subset_GR_lines.csv,
+5,c,PNR1z,subset,GR parameters and completeness reference lines,figures/Figure_05/PNR1z_subset_GR_parameters.csv,
+5,a,PNR1z,subset,individual coefficient inputs,processed/PNR1z_subset_events.csv,
+5,c,PNR1z,subset,observed magnitude inputs,processed/PNR1z_subset_events.csv,
+5,b,PNR1z,full,histogram,figures/Figure_05/PNR1z_full_histogram.csv,
+5,b,PNR1z,full,normal density,figures/Figure_05/PNR1z_full_normal_density.csv,
+5,b,PNR1z,full,reference lines and fitted density parameters,figures/Figure_05/PNR1z_full_reference_parameters.csv,
+5,d,PNR1z,full,magnitude histogram,figures/Figure_05/PNR1z_full_magnitude_histogram.csv,
+5,d,PNR1z,full,observed cumulative counts,figures/Figure_05/PNR1z_full_cumulative_counts.csv,
+5,d,PNR1z,full,fitted GR lines,figures/Figure_05/PNR1z_full_GR_lines.csv,
+5,d,PNR1z,full,GR parameters and completeness reference lines,figures/Figure_05/PNR1z_full_GR_parameters.csv,
+5,b,PNR1z,full,individual coefficient inputs,processed/PNR1z_full_events.csv,
+5,d,PNR1z,full,observed magnitude inputs,processed/PNR1z_full_events.csv,
+5,e,PNR1z,subset and full,forecast and volume curves,figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,
+5,e,PNR1z,all,observed earthquake magnitudes,processed/PNR1z_full_events.csv,
+5,e,PNR1z,subset and full,full forecast grid,processed/PNR1z_forecast_grid.csv.gz,
+5,f,PNR1z,subset and full,forecast and volume curves,figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,
+5,f,PNR1z,all,observed earthquake magnitudes,processed/PNR1z_full_events.csv,
+5,f,PNR1z,subset and full,full forecast grid,processed/PNR1z_forecast_grid.csv.gz,
+4,e,FORGE2022,subset and full,observed peak and forecast bounds,figures/Figure_04/FORGE2022_model_comparison.csv,
+4,f,FORGE2024,subset and full,observed peak and forecast bounds,figures/Figure_04/FORGE2024_model_comparison.csv,
+5,g,PNR1z,subset and full,observed peak and forecast bounds,figures/Figure_05/PNR1z_model_comparison.csv,

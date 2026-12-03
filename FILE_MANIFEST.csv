@@ -1,0 +1,94 @@
+path,rows,columns,description
+processed/FORGE2022_Model1_subset_events.csv,2588,28,"Model 1 events with source IDs, aligned volume, coefficients, bounds and timing diagnostics."
+processed/FORGE2022_Model1_subset_forecast_grid.csv.gz,215695,9,Saved full-resolution forecast and cumulative injection grid; cumulative seismic moment excluded.
+figures/Figure_02/FORGE2022_histogram.csv,40,4,40-bin probability-density histogram in ln(eta_required).
+figures/Figure_02/FORGE2022_normal_density.csv,500,2,"Descriptive normal density, not used for forecast calibration."
+figures/Figure_02/FORGE2022_reference_parameters.csv,5,2,Natural-log reference-line coordinates and descriptive fit statistics.
+figures/Figure_07/FORGE2022_histogram.csv,40,4,40-bin probability-density histogram in ln(eta_required).
+figures/Figure_07/FORGE2022_normal_density.csv,500,2,"Descriptive normal density, not used for forecast calibration."
+figures/Figure_07/FORGE2022_reference_parameters.csv,6,2,Natural-log reference-line coordinates and descriptive fit statistics.
+figures/Figure_06/FORGE2022_event_coefficients.csv,210,7,"Exact Figure 6 scatter observations, with analysis and display timestamps."
+processed/FORGE2022_Model1_full_events.csv,2588,27,"Model 1 events with source IDs, aligned volume, coefficients, bounds and timing diagnostics."
+processed/FORGE2022_Model1_full_forecast_grid.csv.gz,215695,10,Saved full-resolution forecast and cumulative injection grid; cumulative seismic moment excluded.
+figures/Figure_02/FORGE2022_full_histogram.csv,40,4,40-bin probability-density histogram in ln(eta_required).
+figures/Figure_02/FORGE2022_full_normal_density.csv,500,2,"Descriptive normal density, not used for forecast calibration."
+figures/Figure_02/FORGE2022_full_reference_parameters.csv,5,2,Natural-log reference-line coordinates and descriptive fit statistics.
+figures/Figure_07/FORGE2022_full_histogram.csv,40,4,40-bin probability-density histogram in ln(eta_required).
+figures/Figure_07/FORGE2022_full_normal_density.csv,500,2,"Descriptive normal density, not used for forecast calibration."
+figures/Figure_07/FORGE2022_full_reference_parameters.csv,6,2,Natural-log reference-line coordinates and descriptive fit statistics.
+figures/Figure_06/FORGE2022_full_event_coefficients.csv,2588,7,"Exact Figure 6 scatter observations, with analysis and display timestamps."
+processed/FORGE2024_Model1_subset_events.csv,322,24,"Model 1 events with source IDs, aligned volume, coefficients, bounds and timing diagnostics."
+processed/FORGE2024_Model1_subset_forecast_grid.csv.gz,55116,8,Saved full-resolution forecast and cumulative injection grid; cumulative seismic moment excluded.
+figures/Figure_02/FORGE2024_subset_histogram.csv,40,4,40-bin probability-density histogram in ln(eta_required).
+figures/Figure_02/FORGE2024_subset_normal_density.csv,500,2,"Descriptive normal density, not used for forecast calibration."
+figures/Figure_02/FORGE2024_subset_reference_parameters.csv,5,2,Natural-log reference-line coordinates and descriptive fit statistics.
+figures/Figure_07/FORGE2024_subset_histogram.csv,40,4,40-bin probability-density histogram in ln(eta_required).
+figures/Figure_07/FORGE2024_subset_normal_density.csv,500,2,"Descriptive normal density, not used for forecast calibration."
+figures/Figure_07/FORGE2024_subset_reference_parameters.csv,6,2,Natural-log reference-line coordinates and descriptive fit statistics.
+figures/Figure_06/FORGE2024_subset_event_coefficients.csv,322,7,"Exact Figure 6 scatter observations, with analysis and display timestamps."
+processed/FORGE2024_Model1_full_events.csv,2680,22,"Model 1 events with source IDs, aligned volume, coefficients, bounds and timing diagnostics."
+processed/FORGE2024_Model1_full_forecast_grid.csv.gz,166271,10,Saved full-resolution forecast and cumulative injection grid; cumulative seismic moment excluded.
+figures/Figure_02/FORGE2024_full_histogram.csv,40,4,40-bin probability-density histogram in ln(eta_required).
+figures/Figure_02/FORGE2024_full_normal_density.csv,500,2,"Descriptive normal density, not used for forecast calibration."
+figures/Figure_02/FORGE2024_full_reference_parameters.csv,5,2,Natural-log reference-line coordinates and descriptive fit statistics.
+figures/Figure_07/FORGE2024_full_histogram.csv,40,4,40-bin probability-density histogram in ln(eta_required).
+figures/Figure_07/FORGE2024_full_normal_density.csv,500,2,"Descriptive normal density, not used for forecast calibration."
+figures/Figure_07/FORGE2024_full_reference_parameters.csv,6,2,Natural-log reference-line coordinates and descriptive fit statistics.
+figures/Figure_06/FORGE2024_full_event_coefficients.csv,2680,7,"Exact Figure 6 scatter observations, with analysis and display timestamps."
+metadata/FORGE_Model2_calibration_and_peak_results.csv,4,22,"Archived Model 2 calibration parameters, counts, volumes, cutoffs and peak predictions."
+processed/FORGE2022_Model2_events.csv,2588,10,Model 2 catalogue on original shifted/rounded analysis clock; early-calibration membership retained.
+processed/FORGE2022_Model2_forecast_grid.csv.gz,213644,6,Saved LS/NLL forecast endpoints and cumulative injection for both calibration scopes; complete grid.
+figures/Figure_02/FORGE2022_subset_magnitude_histogram.csv,32,3,Histogram numerical coordinates extracted from original plotting function.
+figures/Figure_02/FORGE2022_subset_cumulative_counts.csv,32,2,Observed cumulative magnitude-frequency points.
+figures/Figure_02/FORGE2022_subset_GR_lines.csv,200,3,Exact fitted Gutenberg-Richter line coordinates from original plotting function.
+figures/Figure_02/FORGE2022_subset_GR_parameters.csv,2,4,"Completeness thresholds, b-values and errors used by panel."
+figures/Figure_08/FORGE2022_subset_completeness_scan.csv,23,7,"Exact candidate-Mc scan, reconstructed with original fitting functions; selected parameters verified against saved run."
+figures/Figure_03/FORGE2022_Model2_plotted_endpoints.csv,1829,4,Exact sampled endpoints/volume coordinates selected by current renderer. Interior curves use 200 interpolation fractions.
+figures/Figure_02/FORGE2022_full_magnitude_histogram.csv,53,3,Histogram numerical coordinates extracted from original plotting function.
+figures/Figure_02/FORGE2022_full_cumulative_counts.csv,52,2,Observed cumulative magnitude-frequency points.
+figures/Figure_02/FORGE2022_full_GR_lines.csv,200,3,Exact fitted Gutenberg-Richter line coordinates from original plotting function.
+figures/Figure_02/FORGE2022_full_GR_parameters.csv,2,4,"Completeness thresholds, b-values and errors used by panel."
+figures/Figure_08/FORGE2022_full_completeness_scan.csv,38,7,"Exact candidate-Mc scan, reconstructed with original fitting functions; selected parameters verified against saved run."
+figures/Figure_04/FORGE2022_Model2_plotted_endpoints.csv,11464,6,Exact sampled endpoints/volume coordinates selected by current renderer. Interior curves use 200 interpolation fractions.
+processed/FORGE2024_Model2_events.csv,2680,10,Model 2 catalogue on original shifted/rounded analysis clock; early-calibration membership retained.
+processed/FORGE2024_Model2_forecast_grid.csv.gz,164793,6,Saved LS/NLL forecast endpoints and cumulative injection for both calibration scopes; complete grid.
+figures/Figure_02/FORGE2024_subset_magnitude_histogram.csv,43,3,Histogram numerical coordinates extracted from original plotting function.
+figures/Figure_02/FORGE2024_subset_cumulative_counts.csv,42,2,Observed cumulative magnitude-frequency points.
+figures/Figure_02/FORGE2024_subset_GR_lines.csv,200,3,Exact fitted Gutenberg-Richter line coordinates from original plotting function.
+figures/Figure_02/FORGE2024_subset_GR_parameters.csv,2,4,"Completeness thresholds, b-values and errors used by panel."
+figures/Figure_08/FORGE2024_subset_completeness_scan.csv,35,7,"Exact candidate-Mc scan, reconstructed with original fitting functions; selected parameters verified against saved run."
+figures/Figure_03/FORGE2024_Model2_plotted_endpoints.csv,2666,4,Exact sampled endpoints/volume coordinates selected by current renderer. Interior curves use 200 interpolation fractions.
+figures/Figure_02/FORGE2024_full_magnitude_histogram.csv,59,3,Histogram numerical coordinates extracted from original plotting function.
+figures/Figure_02/FORGE2024_full_cumulative_counts.csv,59,2,Observed cumulative magnitude-frequency points.
+figures/Figure_02/FORGE2024_full_GR_lines.csv,200,3,Exact fitted Gutenberg-Richter line coordinates from original plotting function.
+figures/Figure_02/FORGE2024_full_GR_parameters.csv,2,4,"Completeness thresholds, b-values and errors used by panel."
+figures/Figure_08/FORGE2024_full_completeness_scan.csv,41,7,"Exact candidate-Mc scan, reconstructed with original fitting functions; selected parameters verified against saved run."
+figures/Figure_04/FORGE2024_Model2_plotted_endpoints.csv,9571,6,Exact sampled endpoints/volume coordinates selected by current renderer. Interior curves use 200 interpolation fractions.
+processed/PNR1z_forecast_grid.csv.gz,128442,14,Full prediction grid for both models and calibration scopes; eight-stage PNR subset.
+processed/PNR1z_subset_events.csv,11919,19,"PNR analysis events with cumulative volume, coefficients and calibration membership."
+figures/Figure_05/PNR1z_subset_histogram.csv,40,4,40-bin probability-density histogram in ln(eta_required).
+figures/Figure_05/PNR1z_subset_normal_density.csv,500,2,"Descriptive normal density, not used for forecast calibration."
+figures/Figure_05/PNR1z_subset_reference_parameters.csv,5,2,Natural-log reference-line coordinates and descriptive fit statistics.
+figures/Figure_05/PNR1z_subset_magnitude_histogram.csv,58,3,Histogram numerical coordinates extracted from original plotting function.
+figures/Figure_05/PNR1z_subset_cumulative_counts.csv,57,2,Observed cumulative magnitude-frequency points.
+figures/Figure_05/PNR1z_subset_GR_lines.csv,200,3,Exact fitted Gutenberg-Richter line coordinates from original plotting function.
+figures/Figure_05/PNR1z_subset_GR_parameters.csv,2,7,"Completeness thresholds, b-values and errors used by panel."
+processed/PNR1z_full_events.csv,38453,17,"PNR analysis events with cumulative volume, coefficients and calibration membership."
+figures/Figure_05/PNR1z_full_histogram.csv,40,4,40-bin probability-density histogram in ln(eta_required).
+figures/Figure_05/PNR1z_full_normal_density.csv,500,2,"Descriptive normal density, not used for forecast calibration."
+figures/Figure_05/PNR1z_full_reference_parameters.csv,5,2,Natural-log reference-line coordinates and descriptive fit statistics.
+figures/Figure_05/PNR1z_full_magnitude_histogram.csv,76,3,Histogram numerical coordinates extracted from original plotting function.
+figures/Figure_05/PNR1z_full_cumulative_counts.csv,76,2,Observed cumulative magnitude-frequency points.
+figures/Figure_05/PNR1z_full_GR_lines.csv,200,3,Exact fitted Gutenberg-Richter line coordinates from original plotting function.
+figures/Figure_05/PNR1z_full_GR_parameters.csv,2,7,"Completeness thresholds, b-values and errors used by panel."
+figures/Figure_05/PNR1z_Model1_plotted_curves.csv.gz,9127,54,Exact sampled PNR forecast coordinates and 48 original interior display curves; crossing-band interiors omitted.
+figures/Figure_05/PNR1z_Model2_plotted_curves.csv.gz,9127,54,Exact sampled PNR forecast coordinates and 48 original interior display curves; crossing-band interiors omitted.
+processed/PNR1z_injection_input.csv,91249,4,Extracted PNR injection input supplied to eight-stage workflow; source column names retained.
+figures/Figure_04/FORGE2022_model_comparison.csv,4,10,"Exact forecast comparisons at observed largest event; Model 2 workbook results, not digitized estimates."
+figures/Figure_04/FORGE2024_model_comparison.csv,4,10,"Exact forecast comparisons at observed largest event; Model 2 workbook results, not digitized estimates."
+figures/Figure_05/PNR1z_model_comparison.csv,4,8,"Exact largest-event model comparison, eight-stage and full calibrations."
+processed/maximum_event_forecast_comparison.csv,12,11,"Combined comparison values supporting Figure 4e-f, Figure 5g and manuscript Table 1."
+metadata/interpolation_fractions_200.csv,200,2,FORGE Model 2 interior display-curve fractions: LS+f*(NLL-LS); not independent simulations.
+metadata/calibrated_parameters.csv,114,5,Saved Model 1 and fitted Model 2 coefficients; full-catalogue calibration is retrospective.
+FIGURE_PANEL_INDEX.csv,107,7,Panel-to-file mapping for all Figure 2-8 panels and source selection rules.
+metadata/original_Model2_input_checksums.csv,35,3,Input-workbook/script checksums archived by the Model 2 rerun.
