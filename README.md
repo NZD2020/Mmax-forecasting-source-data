@@ -1,7 +1,7 @@
 # Numerical source data for COMMSENV-26-3842
 
 ## Scope
-Processed datasets and plotted numerical results for Figures 2-8 of 20261126_Mm_manuscript_v3 - no mark-ups.docx. Figure 1 is excluded at the author's request. No original manuscript, figure, script or source dataset was modified. Numerical values were exported from saved calculations or original fitting/plotting functions; no graphic was digitized.
+Download and extract figures.zip, metadata.zip, and processed.zip into the same directory. The extracted folders correspond to the paths listed in FIGURE_PANEL_INDEX.csv.
 
 ## Contents
 - FIGURE_PANEL_INDEX.csv maps every panel to numerical source files and selection rules.
